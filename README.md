@@ -26,7 +26,7 @@ cluster is not yet registered with ArgoCD.
 | Provider credential wiring | Written — 7 harnesses, no secret on disk |
 | Harness probe | Written — real dispatch, gates version flips |
 | Kubernetes manifests | Not started — belongs in `declarative-config` |
-| Build pipeline | Not started — `needle-pod-build` on iad-ci |
+| Build pipeline | Not started — `needle-pod-build` (an iad-ci template; iad-ci is retired 2026-12-08). Any build belongs on the ardenone-cluster Argo Workflows `ci` lane (`container-build` via `declarative-config/k8s/ardenone-cluster/argo-events/ci-generic-sensor.yml`); move-list row 60, not ported, tracked by `declarat-33d4f455` |
 | Cluster bootstrap (M0) | Not started — agent-sandbox is not ArgoCD-registered |
 | Cross-pod bead-claim coordination | **Unsolved** — gates scaling past one replica |
 
